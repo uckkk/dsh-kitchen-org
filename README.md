@@ -1,0 +1,11 @@
+# dsh-kitchen-org · 厨房收纳
+
+## 工具
+
+- `kitchen_org`：厨房收纳：按参数返回家庭收纳方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-kitchen-org
+```
